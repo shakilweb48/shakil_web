@@ -1,0 +1,29 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+
+body{
+    background-color: rgb(49, 197, 197);
+}
+
+.container{
+    width: 1140px;
+    height: 500px;
+    background-color: red;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    margin: auto;
+}
+
+.container-row{
+    height: 45%;
+    width: 95%;
+    border: 5px solid white;
+    margin: auto;
+    padding: 20px;
+    text-align: center;
+    border-radius: 20px;
+}
